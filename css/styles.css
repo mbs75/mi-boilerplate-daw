@@ -1,6 +1,4 @@
-/* ==========================================================================
-   1. RESET PERSONALIZADO & VARIABLES GLOBALES (:root)
-   ========================================================================== */
+
 
 :root {
     /* Paleta de Colores (Inspiración Apple) */
@@ -16,7 +14,7 @@
     /* Fuentes */
     --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
 
-    /* Unidades Absolutas para Estructura General */
+   
     --min-width-layout: 1000px;
     --max-width-layout: 2000px;
     --border-radius-card: 12px;
@@ -25,7 +23,7 @@
     --transition-fast: 0.3s ease;
 }
 
-/* Reset complementario a Normalize */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -42,11 +40,13 @@ body {
     background-color: var(--color-bg-main);
     color: var(--color-text-primary);
     line-height: 1.5;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-/* ==========================================================================
-   2. CONTENEDOR PRINCIPAL (LÍMITES 1000px - 2000px)
-   ========================================================================== */
+
 
 .page-wrapper {
     width: 92%;
@@ -55,11 +55,11 @@ body {
     margin: 2rem auto;
     display: flex;
     gap: 2rem;
+
+    flex:1;
 }
 
-/* ==========================================================================
-   3. CABECERA Y MENÚ CON INTERACCIONES
-   ========================================================================== */
+
 
 .header {
     background-color: rgba(255, 255, 255, 0.85);
@@ -115,9 +115,6 @@ body {
     background-color: rgba(0, 102, 204, 0.08);
 }
 
-/* ==========================================================================
-   4. ESTRUCTURA CON FLEXBOX (MAIN + ASIDE)
-   ========================================================================== */
 
 .main-content {
     flex: 3;
@@ -175,7 +172,7 @@ body {
 
 .card-img {
     width: 100%;
-    height: 180px; /* Unidad absoluta */
+    height: 180px; 
     object-fit: cover;
 }
 
@@ -235,9 +232,6 @@ body {
     text-decoration: none;
 }
 
-/* ==========================================================================
-   5. PIE DE PÁGINA (FOOTER)
-   ========================================================================== */
 
 .footer {
     background-color: var(--color-footer-bg);
@@ -279,14 +273,11 @@ body {
     background-color: var(--color-accent);
 }
 
-/* ==========================================================================
-   6. ELEMENTO CON POSITION FIXED (BOTÓN INFERIOR DERECHO)
-   ========================================================================== */
 
 .fixed-action-btn {
     position: fixed;
-    bottom: 25px; /* Unidad absoluta */
-    right: 25px;  /* Unidad absoluta */
+    bottom: 25px; 
+    right: 25px;  
     width: 48px;
     height: 48px;
     background-color: var(--color-accent);
